@@ -4,7 +4,7 @@
 <dt><a href="#checkHeader">checkHeader(url)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Check if the url header does not start with the specific cases.</p>
 </dd>
-<dt><a href="#checkHeader">checkHeader(title, url)</a> ⇒ <code>string</code></dt>
+<dt><a href="#suspendURL">suspendURL(title, url)</a> ⇒ <code>string</code></dt>
 <dd><p>Check if the url header does not start with the specific cases.</p>
 </dd>
 <dt><a href="#toggleSleep">toggleSleep()</a></dt>
@@ -23,20 +23,20 @@
 ## checkHeader(url) ⇒ <code>boolean</code>
 Check if the url header does not start with the specific cases.
 
-**Kind**: global function
-**Returns**: <code>boolean</code> - - true if the url starts with one of the cases.
+**Kind**: global function  
+**Returns**: <code>boolean</code> - - true if the url starts with one of the cases.  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | url | <code>string</code> | the url in the tab. |
 
-<a name="checkHeader"></a>
+<a name="suspendURL"></a>
 
-## checkHeader(title, url) ⇒ <code>string</code>
+## suspendURL(title, url) ⇒ <code>string</code>
 Check if the url header does not start with the specific cases.
 
-**Kind**: global function
-**Returns**: <code>string</code> - - the final url for the suspended tab with it's parameter.
+**Kind**: global function  
+**Returns**: <code>string</code> - - the final url for the suspended tab with it's parameter.  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -48,16 +48,16 @@ Check if the url header does not start with the specific cases.
 ## toggleSleep()
 Set the active tab in the active window in suspended mode.
 
-**Kind**: global function
+**Kind**: global function  
 <a name="toggleAllSleep"></a>
 
 ## toggleAllSleep()
 Set the all tab except the active tab in the active window in suspended mode.
 
-**Kind**: global function
+**Kind**: global function  
 <a name="wakeAllAsleep"></a>
 
 ## wakeAllAsleep()
 Wake all tab from the active window.
 
-**Kind**: global function
+**Kind**: global function  
