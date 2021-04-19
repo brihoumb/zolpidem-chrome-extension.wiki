@@ -11,7 +11,7 @@
 <dd><p>Load the content of the blob file and recreate the content in it.</p>
 </dd>
 <dt><a href="#importSession">importSession(event)</a></dt>
-<dd><p>Get the file given in the <input> HTML tag.</p>
+<dd><p>Get the file given in the input HTML tag.</p>
 </dd>
 <dt><a href="#dropHandler">dropHandler(event)</a></dt>
 <dd><p>Get the file given when dropped on the HTML tag.</p>
@@ -29,8 +29,8 @@
 ## createTab(url) ⇒ <code>string</code>
 Create a new tab in the window with the given url.
 
-**Kind**: global function
-**Returns**: <code>string</code> - - the id generated for the tab.
+**Kind**: global function  
+**Returns**: <code>string</code> - - the id generated for the tab.  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -41,20 +41,20 @@ Create a new tab in the window with the given url.
 ## setToGroup(tabs, key) ⇒ <code>number</code>
 Assign a group to a list of given tabs if the key isn't -1 (no group).
 
-**Kind**: global function
-**Returns**: <code>number</code> - - the id of the created group or -1 if no group were created.
+**Kind**: global function  
+**Returns**: <code>number</code> - - the id of the created group or -1 if no group were created.  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | tabs | <code>Array.&lt;number&gt;</code> | the list of tabs id. |
-| key | <code>string</code> | the id of the group as a string (-1 if no group). |
+| key | <code>string</code> | the name of the group as a string (-1 if no group). |
 
 <a name="ReadFile"></a>
 
 ## ReadFile(file)
 Load the content of the blob file and recreate the content in it.
 
-**Kind**: global function
+**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -63,9 +63,9 @@ Load the content of the blob file and recreate the content in it.
 <a name="importSession"></a>
 
 ## importSession(event)
-Get the file given in the <input> HTML tag.
+Get the file given in the input HTML tag.
 
-**Kind**: global function
+**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ Get the file given in the <input> HTML tag.
 ## dropHandler(event)
 Get the file given when dropped on the HTML tag.
 
-**Kind**: global function
+**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Get the file given when dropped on the HTML tag.
 ## dragOverHandler(event)
 Change the HTML tag class to highlight the event.
 
-**Kind**: global function
+**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -98,8 +98,9 @@ Change the HTML tag class to highlight the event.
 ## removeClass(event)
 Remove the HTML tag class to stop the highlight of the onDragOver event.
 
-**Kind**: global function
+**Kind**: global function  
 
 | Param | Type | Description |
 | --- | --- | --- |
 | event | <code>Event</code> | see https://developer.mozilla.org/en-US/docs/Web/API/Event. |
+
