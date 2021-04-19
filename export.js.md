@@ -14,8 +14,8 @@
 ## getOrigin(url) ⇒ <code>string</code>
 Retrieve the original tab url.
 
-**Kind**: global function
-**Returns**: <code>string</code> - - the original url if found otherwise the input url.
+**Kind**: global function  
+**Returns**: <code>string</code> - - the original url if found otherwise the input url.  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -26,4 +26,4 @@ Retrieve the original tab url.
 ## exportSession()
 Retrieve all the url in each tab and their group and export them as a JSON.
 
-**Kind**: global function
+**Kind**: global function  
