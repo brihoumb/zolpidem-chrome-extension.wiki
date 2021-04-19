@@ -14,9 +14,9 @@
 ## getURLParameter(sParam) ⇒ <code>string</code>
 Retrieve the parameter from the url.
 
-**Kind**: global function
-**Returns**: <code>string</code> - - the value for the parameter otherwise null.
-**Author**: https://stackoverflow.com/a/22607328/7178091
+**Kind**: global function  
+**Returns**: <code>string</code> - - the value for the parameter otherwise null.  
+**Author**: https://stackoverflow.com/a/22607328/7178091  
 
 | Param | Type | Description |
 | --- | --- | --- |
@@ -27,4 +27,4 @@ Retrieve the parameter from the url.
 ## restore()
 Change the current suspended tab to the original website.
 
-**Kind**: global function
+**Kind**: global function  
